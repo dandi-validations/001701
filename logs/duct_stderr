@@ -1,0 +1,250 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:26:03,401 [    INFO] Validating 218 files
+2026-12-21 20:26:16,171 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:16,572 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:17,092 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:17,177 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:17,591 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:17,747 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:17,810 [    INFO] [1/218] sub-Franklin/sub-Franklin_ses-Franklin-DY17-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:18,042 [    INFO] [2/218] sub-Franklin/sub-Franklin_ses-Franklin-DY19-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:18,194 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:18,299 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:26:18,649 [    INFO] [3/218] sub-Franklin/sub-Franklin_ses-Franklin-DY09-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:18,841 [    INFO] [4/218] sub-Franklin/sub-Franklin_ses-Franklin-DY10-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:19,230 [    INFO] [5/218] sub-Franklin/sub-Franklin_ses-Franklin-DY20-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:19,271 [    INFO] [6/218] sub-Franklin/sub-Franklin_ses-Franklin-DY13-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:19,737 [    INFO] [7/218] sub-Franklin/sub-Franklin_ses-Franklin-DY16-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:20,254 [    INFO] [8/218] sub-Franklin/sub-Franklin_ses-Franklin-DY01-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:21,733 [    INFO] [9/218] sub-Franklin/sub-Franklin_ses-Franklin-DY18-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:22,224 [    INFO] [10/218] sub-Franklin/sub-Franklin_ses-Franklin-DY05-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:22,577 [    INFO] [11/218] sub-Franklin/sub-Franklin_ses-Franklin-DY08-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:23,238 [    INFO] [12/218] sub-Franklin/sub-Franklin_ses-Franklin-DY15-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:23,320 [    INFO] [13/218] sub-Franklin/sub-Franklin_ses-Franklin-DY03-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:23,715 [    INFO] [14/218] sub-Franklin/sub-Franklin_ses-Franklin-DY12-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:24,446 [    INFO] [15/218] sub-Franklin/sub-Franklin_ses-Franklin-DY02-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:24,702 [    INFO] [16/218] sub-Franklin/sub-Franklin_ses-Franklin-DY07-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:26,060 [    INFO] [17/218] sub-Franklin/sub-Franklin_ses-Franklin-DY11-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:26,413 [    INFO] [18/218] sub-Franklin/sub-Franklin_ses-Franklin-DY14-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:26,948 [    INFO] [19/218] sub-Franklin/sub-Franklin_ses-Franklin-DY04-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:27,469 [    INFO] [20/218] sub-Franklin/sub-Franklin_ses-Franklin-DY06-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:27,703 [    INFO] [21/218] sub-Payne/sub-Payne_ses-Payne-DY18-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:28,122 [    INFO] [22/218] sub-Payne/sub-Payne_ses-Payne-DY05-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:28,432 [    INFO] [23/218] sub-Payne/sub-Payne_ses-Payne-DY08-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:29,062 [    INFO] [24/218] sub-Payne/sub-Payne_ses-Payne-DY01-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:30,213 [    INFO] [25/218] sub-Payne/sub-Payne_ses-Payne-DY10-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:30,770 [    INFO] [26/218] sub-Payne/sub-Payne_ses-Payne-DY17-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:31,111 [    INFO] [27/218] sub-Payne/sub-Payne_ses-Payne-DY09-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:31,606 [    INFO] [28/218] sub-Payne/sub-Payne_ses-Payne-DY04-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:31,612 [    INFO] [29/218] sub-Payne/sub-Payne_ses-Payne-DY20-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:32,157 [    INFO] [30/218] sub-Payne/sub-Payne_ses-Payne-DY02-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:32,610 [    INFO] [31/218] sub-Payne/sub-Payne_ses-Payne-DY14-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:33,279 [    INFO] [32/218] sub-Payne/sub-Payne_ses-Payne-DY16-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:34,332 [    INFO] [33/218] sub-Payne/sub-Payne_ses-Payne-DY15-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:34,808 [    INFO] [34/218] sub-Payne/sub-Payne_ses-Payne-DY11-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:35,112 [    INFO] [35/218] sub-Payne/sub-Payne_ses-Payne-DY13-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:35,679 [    INFO] [36/218] sub-Payne/sub-Payne_ses-Payne-DY03-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:35,907 [    INFO] [37/218] sub-Payne/sub-Payne_ses-Payne-DY06-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:36,343 [    INFO] [38/218] sub-Payne/sub-Payne_ses-Payne-DY07-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:37,029 [    INFO] [39/218] sub-Payne/sub-Payne_ses-Payne-DY19-g0_behavior+ecephys.nwb: 2 issues
+2026-12-21 20:26:37,134 [    INFO] [40/218] sub-StickPin/sub-StickPin_ses-StickPin-DY08-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:38,002 [    INFO] [41/218] sub-StickPin/sub-StickPin_ses-StickPin-DY10-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:38,604 [    INFO] [42/218] sub-StickPin/sub-StickPin_ses-StickPin-DY11-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:38,838 [    INFO] [43/218] sub-StickPin/sub-StickPin_ses-StickPin-DY01-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:39,418 [    INFO] [44/218] sub-StickPin/sub-StickPin_ses-StickPin-DY09-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:39,573 [    INFO] [45/218] sub-StickPin/sub-StickPin_ses-StickPin-DY19-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:39,695 [    INFO] [46/218] sub-StickPin/sub-StickPin_ses-StickPin-DY13-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:40,651 [    INFO] [47/218] sub-StickPin/sub-StickPin_ses-StickPin-DY05-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:40,995 [    INFO] [48/218] sub-StickPin/sub-StickPin_ses-StickPin-DY12-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:41,461 [    INFO] [49/218] sub-StickPin/sub-StickPin_ses-StickPin-DY14-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:42,238 [    INFO] [50/218] sub-StickPin/sub-StickPin_ses-StickPin-DY04-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:42,450 [    INFO] [51/218] sub-StickPin/sub-StickPin_ses-StickPin-DY03-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:43,151 [    INFO] [52/218] sub-StickPin/sub-StickPin_ses-StickPin-DY16-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:43,309 [    INFO] [53/218] sub-StickPin/sub-StickPin_ses-StickPin-DY02-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:43,769 [    INFO] [54/218] sub-StickPin/sub-StickPin_ses-StickPin-DY15-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:44,507 [    INFO] [55/218] sub-StickPin/sub-StickPin_ses-StickPin-DY17-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:44,512 [    INFO] [56/218] sub-StickPin/sub-StickPin_ses-StickPin-DY20-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:45,234 [    INFO] [57/218] sub-StickPin/sub-StickPin_ses-StickPin-DY06-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:45,999 [    INFO] [58/218] sub-StickPin/sub-StickPin_ses-StickPin-DY18-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:26:46,738 [    INFO] [59/218] sub-Curie/sub-Curie_ses-Curie-DY01-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:47,070 [    INFO] [60/218] sub-Curie/sub-Curie_ses-Curie-DY18-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:47,395 [    INFO] [61/218] sub-Curie/sub-Curie_ses-Curie-DY16-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:48,053 [    INFO] [62/218] sub-Curie/sub-Curie_ses-Curie-DY02-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:48,196 [    INFO] [63/218] sub-Curie/sub-Curie_ses-Curie-DY07-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:49,256 [    INFO] [64/218] sub-Curie/sub-Curie_ses-Curie-DY08-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:49,476 [    INFO] [65/218] sub-Curie/sub-Curie_ses-Curie-DY20-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:50,251 [    INFO] [66/218] sub-Curie/sub-Curie_ses-Curie-DY05-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:50,718 [    INFO] [67/218] sub-Curie/sub-Curie_ses-Curie-DY11-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:51,546 [    INFO] [68/218] sub-Curie/sub-Curie_ses-Curie-DY06-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:51,713 [    INFO] [69/218] sub-Curie/sub-Curie_ses-Curie-DY09-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:52,265 [    INFO] [70/218] sub-Curie/sub-Curie_ses-Curie-DY12-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:52,627 [    INFO] [71/218] sub-Curie/sub-Curie_ses-Curie-DY10-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:53,453 [    INFO] [72/218] sub-Curie/sub-Curie_ses-Curie-DY14-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:53,643 [    INFO] [73/218] sub-Curie/sub-Curie_ses-Curie-DY19-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:54,220 [    INFO] [74/218] sub-Curie/sub-Curie_ses-Curie-DY13-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:54,766 [    INFO] [75/218] sub-Curie/sub-Curie_ses-Curie-DY15-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:56,380 [    INFO] [76/218] sub-Curie/sub-Curie_ses-Curie-DY17-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:56,508 [    INFO] [77/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY11-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:56,511 [    INFO] [78/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY14-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:56,573 [    INFO] [79/218] sub-Curie/sub-Curie_ses-Curie-DY03-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:58,007 [    INFO] [80/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY19-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:58,210 [    INFO] [81/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY08-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:58,242 [    INFO] [82/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY04-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:26:59,326 [    INFO] [83/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY06-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:00,426 [    INFO] [84/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY17-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:00,772 [    INFO] [85/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY15-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:01,212 [    INFO] [86/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY10-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:02,104 [    INFO] [87/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY01-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:02,988 [    INFO] [88/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY07-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:03,035 [    INFO] [89/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY05-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:03,367 [    INFO] [90/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY16-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:03,530 [    INFO] [91/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY03-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:04,710 [    INFO] [92/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY09-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:05,011 [    INFO] [93/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY13-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:05,726 [    INFO] [94/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY12-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:05,917 [    INFO] [95/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY02-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:06,877 [    INFO] [96/218] sub-TopHat/sub-TopHat_ses-TopHat-DY02-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:07,014 [    INFO] [97/218] sub-Lamarr/sub-Lamarr_ses-Lamarr-DY18-g0_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:07,272 [    INFO] [98/218] sub-TopHat/sub-TopHat_ses-TopHat-DY01-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:07,718 [    INFO] [99/218] sub-TopHat/sub-TopHat_ses-TopHat-DY06-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:08,570 [    INFO] [100/218] sub-TopHat/sub-TopHat_ses-TopHat-DY05-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:09,133 [    INFO] [101/218] sub-TopHat/sub-TopHat_ses-TopHat-DY04-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:09,395 [    INFO] [102/218] sub-TopHat/sub-TopHat_ses-TopHat-DY03-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:09,815 [    INFO] [103/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY04-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:10,807 [    INFO] [104/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY15-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:11,475 [    INFO] [105/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY16-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:11,635 [    INFO] [106/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY13-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:11,906 [    INFO] [107/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY01-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:12,687 [    INFO] [108/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY02-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:13,303 [    INFO] [109/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY19-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:13,794 [    INFO] [110/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY14-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:14,194 [    INFO] [111/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY06-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:14,684 [    INFO] [112/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY20-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:15,340 [    INFO] [113/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY18-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:15,663 [    INFO] [114/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY08-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:16,384 [    INFO] [115/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY05-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:16,523 [    INFO] [116/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY07-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:17,352 [    INFO] [117/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY17-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:17,635 [    INFO] [118/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY09-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:18,163 [    INFO] [119/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY03-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:18,395 [    INFO] [120/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY10-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:19,288 [    INFO] [121/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY11-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:19,722 [    INFO] [122/218] sub-AppleBottom/sub-AppleBottom_ses-AppleBottom-DY12-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:20,112 [    INFO] [123/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY20-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:20,243 [    INFO] [124/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY13-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:21,260 [    INFO] [125/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY17-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:21,653 [    INFO] [126/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY09-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:22,183 [    INFO] [127/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY10-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:22,634 [    INFO] [128/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY08-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:23,163 [    INFO] [129/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY16-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:23,615 [    INFO] [130/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY05-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:23,772 [    INFO] [131/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY12-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:24,203 [    INFO] [132/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY15-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:25,264 [    INFO] [133/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY14-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:25,541 [    INFO] [134/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY19-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:26,200 [    INFO] [135/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY03-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:26,341 [    INFO] [136/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY06-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:26,970 [    INFO] [137/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY01-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:27,508 [    INFO] [138/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY04-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:27,759 [    INFO] [139/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY02-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:28,141 [    INFO] [140/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY11-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:29,119 [    INFO] [141/218] sub-BaggySweatpants/sub-BaggySweatpants_ses-BaggySweatpants-DY07-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:29,497 [    INFO] [142/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY06-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:30,287 [    INFO] [143/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY19-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:30,522 [    INFO] [144/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY15-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:31,019 [    INFO] [145/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY18-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:31,632 [    INFO] [146/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY12-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:32,157 [    INFO] [147/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY02-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:32,352 [    INFO] [148/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY13-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:33,067 [    INFO] [149/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY03-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:33,830 [    INFO] [150/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY17-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:34,447 [    INFO] [151/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY07-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:34,947 [    INFO] [152/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY04-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:35,228 [    INFO] [153/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY16-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:35,675 [    INFO] [154/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY05-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:36,187 [    INFO] [155/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY14-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:36,615 [    INFO] [156/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY09-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:37,554 [    INFO] [157/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY10-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:37,724 [    INFO] [158/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY08-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:38,502 [    INFO] [159/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY11-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:39,117 [    INFO] [160/218] sub-Noether/sub-Noether_ses-Noether-DY16-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:39,183 [    INFO] [161/218] sub-Lovelace/sub-Lovelace_ses-Lovelace-DY01-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:39,679 [    INFO] [162/218] sub-Noether/sub-Noether_ses-Noether-DY18-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:40,218 [    INFO] [163/218] sub-Noether/sub-Noether_ses-Noether-DY05-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:40,517 [    INFO] [164/218] sub-Noether/sub-Noether_ses-Noether-DY11-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:41,979 [    INFO] [165/218] sub-Noether/sub-Noether_ses-Noether-DY17-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:42,319 [    INFO] [166/218] sub-Noether/sub-Noether_ses-Noether-DY07-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:42,432 [    INFO] [167/218] sub-Noether/sub-Noether_ses-Noether-DY03-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:43,208 [    INFO] [168/218] sub-Noether/sub-Noether_ses-Noether-DY04-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:43,437 [    INFO] [169/218] sub-Noether/sub-Noether_ses-Noether-DY19-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:43,759 [    INFO] [170/218] sub-Noether/sub-Noether_ses-Noether-DY09-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:44,327 [    INFO] [171/218] sub-Noether/sub-Noether_ses-Noether-DY13-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:44,752 [    INFO] [172/218] sub-Noether/sub-Noether_ses-Noether-DY01-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:45,859 [    INFO] [173/218] sub-Noether/sub-Noether_ses-Noether-DY08-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:46,447 [    INFO] [174/218] sub-Noether/sub-Noether_ses-Noether-DY12-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:46,651 [    INFO] [175/218] sub-Noether/sub-Noether_ses-Noether-DY14-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:47,282 [    INFO] [176/218] sub-Noether/sub-Noether_ses-Noether-DY02-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:47,392 [    INFO] [177/218] sub-Noether/sub-Noether_ses-Noether-DY06-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:47,928 [    INFO] [178/218] sub-Noether/sub-Noether_ses-Noether-DY10-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:48,414 [    INFO] [179/218] sub-Noether/sub-Noether_ses-Noether-DY20-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:48,987 [    INFO] [180/218] sub-Noether/sub-Noether_ses-Noether-DY15-g1_behavior+ecephys.nwb: 1 issue
+2026-12-21 20:27:49,569 [    INFO] [181/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY19-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:50,534 [    INFO] [182/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY15-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:51,311 [    INFO] [183/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY05-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:51,332 [    INFO] [184/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY06-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:51,374 [    INFO] [185/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY10-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:51,458 [    INFO] [186/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY16-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:52,309 [    INFO] [187/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY18-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:53,155 [    INFO] [188/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY17-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:53,684 [    INFO] [189/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY08-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:54,402 [    INFO] [190/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY12-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:55,169 [    INFO] [191/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY14-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:55,303 [    INFO] [192/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY13-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:55,963 [    INFO] [193/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY01-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:56,017 [    INFO] [194/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY03-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:56,115 [    INFO] [195/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY20-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:57,104 [    INFO] [196/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY07-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:57,521 [    INFO] [197/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY11-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:58,016 [    INFO] [198/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY04-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:58,938 [    INFO] [199/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY12-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:59,050 [    INFO] [200/218] sub-TopCoat/sub-TopCoat_ses-TopCoat-DY09-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:27:59,548 [    INFO] [201/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY06-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:00,115 [    INFO] [202/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY02-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:00,206 [    INFO] [203/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY09-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:01,116 [    INFO] [204/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY18-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:01,553 [    INFO] [205/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY17-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:01,666 [    INFO] [206/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY11-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:02,754 [    INFO] [207/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY08-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:02,906 [    INFO] [208/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY10-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:03,494 [    INFO] [209/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY20-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:03,774 [    INFO] [210/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY01-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:03,983 [    INFO] [211/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY14-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:04,753 [    INFO] [212/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY15-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:05,094 [    INFO] [213/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY13-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:05,331 [    INFO] [214/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY07-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:05,847 [    INFO] [215/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY04-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:06,083 [    INFO] [216/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY03-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:06,438 [    INFO] [217/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY16-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:06,607 [    INFO] [218/218] sub-StrappyReeboks/sub-StrappyReeboks_ses-StrappyReeboks-DY19-g1_behavior+ecephys.nwb: 3 issues
+2026-12-21 20:28:07,830 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 659
+By severity:
+  WARNING: 441
+  INFO: 218
+By validator:
+  nwbinspector: 441
+  dandi: 218
+By standard:
+  N/A: 441
+  DANDI-LAYOUT: 218
+2026-12-21 20:28:07,832 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.26.00Z-3984.log
+2026-12-21 20:28:08,629 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.28.08Z-51920.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
